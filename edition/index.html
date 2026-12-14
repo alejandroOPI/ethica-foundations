@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ethica · Parts I–II</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<main>
+<header><h1>Ethica</h1><span>Spinoza’s <i>Ethics</i></span><span id="count"></span></header>
+<nav id="books" aria-label="Parts"></nav>
+<section class="search">
+  <input type="search" id="search" placeholder="Find a phrase or I.14" aria-label="Search both languages">
+  <select id="choose" aria-label="Proposition"></select>
+  <button id="prev" aria-label="Previous proposition">←</button>
+  <button id="next" aria-label="Next proposition">→</button>
+</section>
+<article>
+<div id="place"></div>
+<div id="modelLayer"></div>
+<h2 id="statement"></h2>
+<details><summary>Latin text &amp; first demonstration</summary><p lang="la" id="latin"></p><p lang="la" id="proof"></p></details>
+<details id="audit"><summary></summary><div></div></details>
+</article>
+<div class="bar"><div class="tabs"><button id="textMode">Text citations</button><button id="leanMode">Readings</button><button id="proofMode">Lean proofs</button></div><button id="reset">Restore premises</button></div>
+<div id="legend"></div>
+<label id="focusFilter" hidden><input type="checkbox" id="primaryOnly"> Only proposition theorems</label>
+<div id="network"></div>
+<details id="commitments">
+  <summary>Parts I–II · What changes if we withhold a commitment?</summary>
+  <label>Withhold <select id="experiment"></select></label>
+  <p id="experimentNote"></p>
+  <div id="experimentCount" role="status"></div>
+  <div id="experimentMap"></div>
+  <p id="experimentWhy"></p>
+  <small>Each comparison starts with all premises on. It leaves your graph settings unchanged. A cross marks an interrupted primary argument. Other arguments may still require additional premises. Select a proposition for its reasons and proof audit.</small>
+</details>
+<details id="review">
+  <summary>Parts I–II · Inspect a premise and its evidence</summary>
+  <label>Show <select id="reviewGroup">
+    <option value="Gap">Tested gaps</option>
+    <option value="Commitment">All commitments</option>
+    <option value="Tested">Commitments with counterexamples</option>
+    <option value="Law">Additional laws</option>
+    <option value="Instance">Conditions on a case</option>
+    <option value="Convention">Conventions</option>
+    <option value="Derived">Derived steps</option>
+    <option value="Text">Textual starting points</option>
+    <option value="">All premises</option>
+  </select></label>
+  <label><input id="reviewLocal" type="checkbox"> Only the current primary argument and its inputs</label>
+  <p id="reviewCount" role="status"></p>
+  <label>Premise <select id="reviewList"></select></label>
+  <div id="evidence"></div>
+  <small>Each test concerns the stated inference. A counterexample can leave the proposition defensible by another argument. Filters use the same routes as the withdrawal tests.</small>
+</details>
+<details id="overview">
+  <summary>Trace connections across both parts</summary>
+  <div id="map"></div>
+</details>
+<section id="analysis"></section>
+<footer>Spinoza · <i>Ethica</i> (1677) · English by R. H. M. Elwes · <a href="https://github.com/Nakammura/spinoza-ethica-lean/tree/6d4c0461265e50a3bbedb640fe60d9ad292b50a7/texts">Source texts</a></footer>
+</main>
+<script type="application/json" id="data">/*DATA*/</script>
+<script>/*SCRIPT*/</script>
+</body></html>

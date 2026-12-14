@@ -1,0 +1,868 @@
+[
+  {
+    "id": "1.1",
+    "latin": "Substantia prior est natura suis affectionibus.",
+    "english": "Substance is by nature prior to its modifications.",
+    "proof": "Patet ex definitione 3 et 5.",
+    "cites": []
+  },
+  {
+    "id": "1.2",
+    "latin": "Duæ substantiæ diversa attributa habentes nihil inter se commune habent.",
+    "english": "Two substances, whose attributes are different, have nothing in common.",
+    "proof": "Patet etiam ex definitione 3. Unaquæque enim in se debet esse et per se debet concipi sive conceptus unius conceptum alterius non involvit.",
+    "cites": []
+  },
+  {
+    "id": "1.3",
+    "latin": "Quæ res nihil commune inter se habent, earum una alterius causa esse non potest.",
+    "english": "Things which have nothing in common cannot be one the cause of the other.",
+    "proof": "Si nihil commune cum se invicem habent, ergo (per axioma 5) nec per se invicem possunt intelligi adeoque (per axioma 4) una alterius causa esse non potest.",
+    "cites": []
+  },
+  {
+    "id": "1.4",
+    "latin": "Duæ aut plures res distinctæ vel inter se distinguuntur ex diversitate attributorum substantiarum vel ex diversitate earundem affectionum.",
+    "english": "Two or more distinct things are distinguished one from the other, either by the difference of the attributes of the substances, or by the difference of their modifications.",
+    "proof": "Omnia quæ sunt vel in se vel in alio sunt (per axioma 1) hoc est (per definitiones 3 et 5) extra intellectum nihil datur præter substantias earumque affectiones. Nihil ergo extra intellectum datur per quod plures res distingui inter se possunt præter substantias sive quod idem est (per definitionem 4) earum attributa earumque affectiones.",
+    "cites": []
+  },
+  {
+    "id": "1.5",
+    "latin": "In rerum natura non possunt dari duæ aut plures substantiæ ejusdem naturæ sive attributi.",
+    "english": "There cannot exist in the universe two or more substances having the same nature or attribute.",
+    "proof": "Si darentur plures distinctæ, deberent inter se distingui vel ex diversitate attributorum vel ex diversitate affectionum (per propositionem præcedentem). Si tantum ex diversitate attributorum, concedetur ergo non dari nisi unam ejusdem attributi. At si ex diversitate affectionum, cum substantia sit prior natura suis affectionibus (per propositionem 1) depositis ergo affectionibus et in se considerata hoc est (per definitionem 3 et axioma 6) vere considerata, non poterit concipi ab alia distingui hoc est (per propositionem præcedentem) non poterunt dari plures sed tantum una.",
+    "cites": [
+      "1.1",
+      "1.4"
+    ]
+  },
+  {
+    "id": "1.6",
+    "latin": "Una substantia non potest produci ab alia substantia.",
+    "english": "One substance cannot be produced by another substance.",
+    "proof": "In rerum natura non possunt dari duæ substantiæ ejusdem attributi (per propositionem præcedentem) hoc est (per propositionem 2) quæ aliquid inter se commune habent. Adeoque (per propositionem 3) una alterius causa esse nequit sive ab alia non potest produci.",
+    "cites": [
+      "1.2",
+      "1.3",
+      "1.5"
+    ]
+  },
+  {
+    "id": "1.7",
+    "latin": "Ad naturam substantiæ pertinet existere.",
+    "english": "Existence belongs to the nature of substances.",
+    "proof": "Substantia non potest produci ab alio (per corollarium propositionis præcedentis); erit itaque causa sui id est (per definitionem 1) ipsius essentia involvit necessario existentiam sive ad ejus naturam pertinet existere.",
+    "cites": [
+      "1.6"
+    ]
+  },
+  {
+    "id": "1.8",
+    "latin": "Omnis substantia est necessario infinita.",
+    "english": "Every substance is necessarily infinite.",
+    "proof": "Substantia unius attributi non nisi unica existit (per propositionem 5) et ad ipsius naturam pertinet existere (per propositionem 7). Erit ergo de ipsius natura vel finita vel infinita existere. At non finita. Nam (per definitionem 2) deberet terminari ab alia ejusdem naturæ quæ etiam necessario deberet existere (per propositionem 7) adeoque darentur duæ substantiæ ejusdem attributi, quod est absurdum (per propositionem 5). Existit ergo infinita.",
+    "cites": [
+      "1.5",
+      "1.7"
+    ]
+  },
+  {
+    "id": "1.9",
+    "latin": "Quo plus realitatis aut esse unaquæque res habet eo plura attributa ipsi competunt.",
+    "english": "The more reality or being a thing has, the greater the number of its attributes (Def. iv.).",
+    "proof": "Patet ex definitione 4.",
+    "cites": []
+  },
+  {
+    "id": "1.10",
+    "latin": "Unumquodque unius substantiæ attributum per se concipi debet.",
+    "english": "Each particular attribute of the one substance must be conceived through itself.",
+    "proof": "Attributum enim est id quod intellectus de substantia percipit tanquam ejus essentiam constituens (per definitionem 4) adeoque (per definitionem 3) per se concipi debet.",
+    "cites": []
+  },
+  {
+    "id": "1.11",
+    "latin": "Deus sive substantia constans infinitis attributis quorum unumquodque æternam et infinitam essentiam exprimit, necessario existit.",
+    "english": "God, or substance, consisting of infinite attributes, of which each expresses eternal and infinite essentiality, necessarily exists.",
+    "proof": "Si negas, concipe si fieri potest, Deum non existere. Ergo (per axioma 7) ejus essentia non involvit existentiam. Atqui hoc (per propositionem 7) est absurdum : ergo Deus necessario existit.",
+    "cites": [
+      "1.7"
+    ]
+  },
+  {
+    "id": "1.12",
+    "latin": "Nullum substantiæ attributum potest vere concipi ex quo sequatur substantiam posse dividi.",
+    "english": "No attribute of substance can be conceived from which it would follow that substance can be divided.",
+    "proof": "Partes enim in quas substantia sic concepta divideretur, vel naturam substantiæ retinebunt vel non. Si primum, tum (per 8 propositionem) unaquæque pars debebit esse infinita et (per propositionem 6) causa sui et (per propositionem 5) constare debebit ex diverso attributo adeoque ex una substantia plures constitui poterunt, quod (per propositionem 6) est absurdum. Adde quod partes (per propositionem 2) nihil commune cum suo toto haberent et totum (per definitionem 4 et propositionem 10) absque suis partibus et esse et concipi posset, quod absurdum esse nemo dubitare poterit. Si autem secundum ponatur quod scilicet partes naturam substantiæ non retinebunt, ergo cum tota substantia in æquales partes esset divisa, naturam substantiæ amitteret et esse desineret, quod (per propositionem 7) est absurdum.",
+    "cites": [
+      "1.2",
+      "1.5",
+      "1.6",
+      "1.7",
+      "1.8",
+      "1.10"
+    ]
+  },
+  {
+    "id": "1.13",
+    "latin": "Substantia absolute infinita est indivisibilis.",
+    "english": "Substance absolutely infinite is indivisible",
+    "proof": "Si enim divisibilis esset, partes in quas divideretur vel naturam substantiæ absolute infinitæ retinebunt vel non. Si primum, dabuntur ergo plures substantiæ ejusdem naturæ, quod (per propositionem 5) est absurdum. Si secundum ponatur, ergo (ut supra) poterit substantia absolute infinita desinere esse, quod (per propositionem 11) est etiam absurdum.",
+    "cites": [
+      "1.5",
+      "1.11"
+    ]
+  },
+  {
+    "id": "1.14",
+    "latin": "Præter Deum nulla dari neque concipi potest substantia.",
+    "english": "Besides God no substance can be granted or conceived.",
+    "proof": "Cum Deus sit ens absolute infinitum de quo nullum attributum quod essentiam substantiæ exprimit, negari potest (per definitionem 6) isque necessario existat (per propositionem 11) si aliqua substantia præter Deum daretur, ea explicari deberet per aliquod attributum Dei sicque duæ substantiæ ejusdem attributi existerent, quod (per propositionem 5) est absurdum adeoque nulla substantia extra Deum dari potest et consequenter non etiam concipi. Nam si posset concipi, deberet necessario concipi ut existens; atqui hoc (per primam partem hujus demonstrationis) est absurdum. Ergo extra Deum nulla dari neque concipi potest substantia.",
+    "cites": [
+      "1.5",
+      "1.11"
+    ]
+  },
+  {
+    "id": "1.15",
+    "latin": "Quicquid est, in Deo est et nihil sine Deo esse neque concipi potest.",
+    "english": "Whatsoever is, is in God, and without God nothing can be, or be conceived.",
+    "proof": "Præter Deum nulla datur neque concipi potest substantia (per 14 propositionem) hoc est (per definitionem 3) res quæ in se est et per se concipitur. Modi autem (per definitionem 5) sine substantia nec esse nec concipi possunt; quare hi in sola divina natura esse et per ipsam solam concipi possunt. Atqui præter substantias et modos nil datur (per axioma 1). Ergo nihil sine Deo esse neque concipi potest.",
+    "cites": [
+      "1.14"
+    ]
+  },
+  {
+    "id": "1.16",
+    "latin": "Ex necessitate divinæ naturæ infinita infinitis modis (hoc est omnia quæ sub intellectum infinitum cadere possunt) sequi debent.",
+    "english": "From the necessity of the divine nature must follow an infinite number of things in infinite ways-that is, all things which can fall within the sphere of infinite intellect.",
+    "proof": "Hæc propositio unicuique manifesta esse debet si modo ad hoc attendat quod ex data cujuscunque rei definitione plures proprietates intellectus concludit, quæ revera ex eadem (hoc est ipsa rei essentia) necessario sequuntur et eo plures quo plus realitatis rei definitio exprimit hoc est quo plus realitatis rei definitæ essentia involvit. Cum autem natura divina infinita absolute attributa habeat (per definitionem 6) quorum etiam unumquodque infinitam essentiam in suo genere exprimit, ex ejusdem ergo necessitate infinita infinitis modis (hoc est omnia quæ sub intellectum infinitum cadere possunt) necessario sequi debent.",
+    "cites": []
+  },
+  {
+    "id": "1.17",
+    "latin": "Deus ex solis suæ naturæ legibus et a nemine coactus agit.",
+    "english": "God acts solely by the laws of his own nature, and is not constrained by anyone.",
+    "proof": "Ex sola divinæ naturæ necessitate vel (quod idem est) ex solis ejusdem naturæ legibus infinita absolute sequi modo propositione 16 ostendimus et propositione 15 demonstravimus nihil sine Deo esse nec concipi posse sed omnia in Deo esse; quare nihil extra ipsum esse potest a quo ad agendum determinetur vel cogatur atque adeo Deus ex solis suæ naturæ legibus et a nemine coactus agit.",
+    "cites": [
+      "1.15",
+      "1.16"
+    ]
+  },
+  {
+    "id": "1.18",
+    "latin": "Deus est omnium rerum causa immanens, non vero transiens.",
+    "english": "God is the indwelling and not the transient cause of all things.",
+    "proof": "Omnia quæ sunt, in Deo sunt et per Deum concipi debent (per propositionem 15) adeoque (per corollarium I propositionis 16 hujus) Deus rerum quæ in ipso sunt, est causa, quod est primum. Deinde extra Deum nulla potest dari substantia (per propositionem 14) hoc est (per definitionem 3) res quæ extra Deum in se sit, quod erat secundum. Deus ergo est omnium rerum causa immanens, non vero transiens.",
+    "cites": [
+      "1.14",
+      "1.15",
+      "1.16"
+    ]
+  },
+  {
+    "id": "1.19",
+    "latin": "Deus sive omnia Dei attributa sunt æterna.",
+    "english": "God, and all the attributes of God, are eternal.",
+    "proof": "Deus enim (per definitionem 6) est substantia quæ (per propositionem 11) necessario existit hoc est (per propositionem 7) ad cujus naturam pertinet existere sive (quod idem est) ex cujus definitione sequitur ipsum existere adeoque (per definitionem 8) est æternus. Deinde per Dei attributa intelligendum est id quod (per definitionem 4) divinæ substantiæ essentiam exprimit hoc est id quod ad substantiam pertinet : id ipsum inquam ipsa attributa involvere debent. Atqui ad naturam substantiæ (ut jam ex propositione 7 demonstravi) pertinet æternitas. Ergo unumquodque attributorum æternitatem involvere debet adeoque omnia sunt æterna.",
+    "cites": [
+      "1.7",
+      "1.11"
+    ]
+  },
+  {
+    "id": "1.20",
+    "latin": "Dei existentia ejusque essentia unum et idem sunt.",
+    "english": "The existence of God and his essence are one and the same.",
+    "proof": "Deus (per antecedentem propositionem) ejusque omnia attributa sunt æterna hoc est (per definitionem 8) unumquodque ejus attributorum existentiam exprimit. Eadem ergo Dei attributa quæ (per definitionem 4) Dei æternam essentiam explicant, ejus simul æternam existentiam explicant hoc est illud ipsum quod essentiam Dei constituit, constituit simul ipsius existentiam adeoque hæc et ipsius essentia unum et idem sunt.",
+    "cites": [
+      "1.19"
+    ]
+  },
+  {
+    "id": "1.21",
+    "latin": "Omnia quæ ex absoluta natura alicujus attributi Dei sequuntur, semper et infinita existere debuerunt sive per idem attributum æterna et infinita sunt.",
+    "english": "All things which follow from the absolute nature of any attribute of God must always exist and be infinite, or, in other words, are eternal and infinite through the said attribute.",
+    "proof": "Concipe si fieri potest (siquidem neges) aliquid in aliquo Dei attributo ex ipsius absoluta natura sequi quod finitum sit et determinatam habeat existentiam sive durationem exempli gratia ideam Dei in cogitatione. At cogitatio quandoquidem Dei attributum supponitur, est necessario (per propositionem 11) sua natura infinita. Verum quatenus ipsa ideam Dei habet, finita supponitur. At (per definitionem 2) finita concipi non potest nisi per ipsam cogitationem determinetur. Sed non per ipsam cogitationem quatenus ideam Dei constituit; eatenus enim finita supponitur esse : ergo per cogitationem quatenus ideam Dei non constituit, quæ tamen (per propositionem 11) necessario existere debet. Datur igitur cogitatio non constituens ideam Dei ac propterea ex ejus natura quatenus est absoluta cogitatio, non sequitur necessario idea Dei (concipitur enim ideam Dei constituens et non constituens). Quod est contra hypothesin. Quare si idea Dei in cogitatione aut aliquid (perinde est quicquid sumatur quandoquidem demonstratio universalis est) in aliquo Dei attributo ex necessitate absolutæ naturæ ipsius attributi sequatur, id debet necessario esse infinitum; quod erat primum. Deinde id quod ex necessitate naturæ alicujus attributi ita sequitur, non potest determinatam habere existentiam sive durationem. Nam si neges, supponatur res quæ ex necessitate naturæ alicujus attributi sequitur, dari in aliquo Dei attributo exempli gratia idea Dei in cogitatione eaque supponatur aliquando non exstitisse vel non exstitura. Cum autem cogitatio Dei attributum supponatur, debet et necessario et immutabilis existere (per propositionem 11 et corollarium II propositionis 20). Quare ultra limites durationis ideæ Dei (supponitur enim aliquando non exstitisse aut non exstitura) cogitatio sine idea Dei existere debebit; atqui hoc est contra hypothesin; supponitur enim ex data cogitatione necessario sequi ideam Dei. Ergo idea Dei in cogitatione aut aliquid quod necessario ex absoluta natura alicujus attributi Dei sequitur, non potest determinatam habere durationem sed per idem attributum æternum est, quod erat secundum. Nota hoc idem esse affirmandum de quacunque re quæ in aliquo Dei attributo ex Dei absoluta natura necessario sequitur.",
+    "cites": [
+      "1.11",
+      "1.20"
+    ]
+  },
+  {
+    "id": "1.22",
+    "latin": "Quicquid ex aliquo Dei attributo quatenus modificatum est tali modificatione quæ et necessario et infinita per idem existit, sequitur, debet quoque et necessario et infinitum existere.",
+    "english": "Whatsoever follows from any attribute of God, in so far as it is modified by a modification, which exists necessarily and as infinite, through the said attribute, must also exist necessarily and as infinite.",
+    "proof": "Hujus propositionis demonstratio procedit eodem modo ac demonstratio præcedentis.",
+    "cites": [
+      "1.21"
+    ]
+  },
+  {
+    "id": "1.23",
+    "latin": "Omnis modus qui et necessario et infinitus existit, necessario sequi debuit vel ex absoluta natura alicujus attributi Dei vel ex aliquo attributo modificato modificatione quæ et necessario et infinita existit.",
+    "english": "Every mode, which exists both necessarily and as infinite, must necessarily follow either from the absolute nature of some attribute of God, or from an attribute modified by a modification which exists necessarily, and as infinite.",
+    "proof": "Modus enim in alio est per quod concipi debet (per definitionem 5) hoc est (per propositionem 15) in solo Deo est et per solum Deum concipi potest. Si ergo modus concipitur necessario existere et infinitus esse, utrumque hoc debet necessario concludi sive percipi per aliquod Dei attributum quatenus idem concipitur infinitatem et necessitatem existentiæ sive (quod per definitionem 8 idem est) æternitatem exprimere hoc est (per definitionem 6 et propositionem 19) quatenus absolute consideratur. Modus ergo qui et necessario et infinitus existit, ex absoluta natura alicujus Dei attributi sequi debuit hocque vel immediate (de quo vide propositionem 21) vel mediante aliqua modificatione quæ ex ejus absoluta natura sequitur hoc est (per propositionem præcedentem) quæ et necessario et infinita existit.",
+    "cites": [
+      "1.15",
+      "1.19",
+      "1.21",
+      "1.22"
+    ]
+  },
+  {
+    "id": "1.24",
+    "latin": "Rerum a Deo productarum essentia non involvit existentiam.",
+    "english": "The essence of things produced by God does not involve existence.",
+    "proof": "Patet ex definitione 1. Id enim cujus natura (in se scilicet considerata) involvit existentiam, causa est sui et ex sola suæ naturæ necessitate existit.",
+    "cites": []
+  },
+  {
+    "id": "1.25",
+    "latin": "Deus non tantum est causa efficiens rerum existentiæ sed etiam essentiæ.",
+    "english": "God is the efficient cause not only of the existence of things, but also of their essence.",
+    "proof": "Si negas, ergo rerum essentiæ Deus non est causa adeoque (per axioma 4) potest rerum essentia sine Deo concipi : atqui hoc (per propositionem 15) est absurdum. Ergo rerum etiam essentiæ Deus est causa.",
+    "cites": [
+      "1.15"
+    ]
+  },
+  {
+    "id": "1.26",
+    "latin": "Res quæ ad aliquid operandum determinata est, a Deo necessario sic fuit determinata et quæ a Deo non est determinata, non potest se ipsam ad operandum determinare.",
+    "english": "A thing which is conditioned to act in a particular manner, has necessarily been thus conditioned by God ; and that which has not been conditioned by God cannot condition itself to act.",
+    "proof": "Id per quod res determinatæ ad aliquid operandum dicuntur, necessario quid positivum est (ut per se notum). Adeoque tam ejus essentiæ quam existentiæ Deus ex necessitate suæ naturæ est causa efficiens (per propositiones 25 et 16) quod erat primum. Ex quo etiam quod secundo proponitur clarissime sequitur. Nam si res quæ a Deo determinata non est, se ipsam determinare posset, prima pars hujus falsa esset, quod est absurdum, ut ostendimus.",
+    "cites": [
+      "1.16",
+      "1.25"
+    ]
+  },
+  {
+    "id": "1.27",
+    "latin": "Res quæ a Deo ad aliquid operandum determinata est, se ipsam indeterminatam reddere non potest.",
+    "english": "A thing, which has been conditioned by God to act in a particular way, cannot render itself unconditioned.",
+    "proof": "Hæc propositio patet ex axiomate tertio.",
+    "cites": []
+  },
+  {
+    "id": "1.28",
+    "latin": "Quodcunque singulare sive quævis res quæ finita est et determinatam habet existentiam, non potest existere nec ad operandum determinari nisi ad existendum et operandum determinetur ab alia causa quæ etiam finita est et determinatam habet existentiam et rursus hæc causa non potest etiam existere neque ad operandum determinari nisi ab alia quæ etiam finita est et determinatam habet existentiam, determinetur ad existendum et operandum et sic in infinitum.",
+    "english": "Every individual thing, or everything which is finite and has a conditioned existence, cannot exist or be conditioned to act, unless it be conditioned for existence and action by a cause other than itself, which also is finite, and has a conditioned existence ; and likewise this cause cannot in its turn exist, or be conditioned to act, unless it be conditioned for existence and action by another cause, which also is finite, and has a conditioned existence, and so on to infinity.",
+    "proof": "Quicquid determinatum est ad existendum et operandum, a Deo sic determinatum est (per propositionem 26 et corollarium propositionis 24). At id quod finitum est et determinatam habet existentiam, ab absoluta natura alicujus Dei attributi produci non potuit; quicquid enim ex absoluta natura alicujus Dei attributi sequitur, id infinitum et æternum est (per propositionem 21). Debuit ergo ex Deo vel aliquo ejus attributo sequi quatenus aliquo modo affectum consideratur; præter enim substantiam et modos nil datur (per axioma 1 et definitionibus 3 et 5) et modi (per corollarium propositionis 25) nihil sunt nisi Dei attributorum affectiones. At ex Deo vel aliquo ejus attributo quatenus affectum est modificatione quæ æterna et infinita est, sequi etiam non potuit (per propositionem 22). Debuit ergo sequi vel ad existendum et operandum determinari a Deo vel aliquo ejus attributo quatenus modificatum est modificatione quæ finita est et determinatam habet existentiam. Quod erat primum. Deinde hæc rursus causa sive hic modus (per eandem rationem qua primam partem hujus jam jam demonstravimus) debuit etiam determinari ab alia quæ etiam finita est et determinatam habet existentiam et rursus hæc ultima (per eandem rationem) ab alia et sic semper (per eandem rationem) in infinitum.",
+    "cites": [
+      "1.21",
+      "1.22",
+      "1.24",
+      "1.25",
+      "1.26"
+    ]
+  },
+  {
+    "id": "1.29",
+    "latin": "In rerum natura nullum datur contingens sed omnia ex necessitate divinæ naturæ determinata sunt ad certo modo existendum et operandum.",
+    "english": "Nothing in the universe is contingent, but all things are conditioned to exist and operate in a particular manner by the necessity of the divine nature.",
+    "proof": "Quicquid est in Deo est (per propositionem 15) : Deus autem non potest dici res contingens. Nam (per propositionem 11) necessario, non vero contingenter existit. Modi deinde divinæ naturæ ex eadem etiam necessario, non vero contingenter secuti sunt (per propositionem 16) idque vel quatenus divina natura absolute (per propositionem 21) vel quatenus certo modo ad agendum determinata consideratur (per propositionem 27). Porro horum modorum Deus non tantum est causa quatenus simpliciter existunt (per corollarium propositionis 24) sed etiam (per propositionem 26) quatenus ad aliquid operandum determinati considerantur. Quod si a Deo (per eandem propositionem) determinati non sint, impossibile, non vero contingens est ut se ipsos determinent et contra (per propositionem 27) si a Deo determinati sint, impossibile, non vero contingens est ut se ipsos indeterminatos reddant. Quare omnia ex necessitate divinæ naturæ determinata sunt, non tantum ad existendum sed etiam ad certo modo existendum et operandum nullumque datur contingens.",
+    "cites": [
+      "1.11",
+      "1.15",
+      "1.16",
+      "1.21",
+      "1.24",
+      "1.26",
+      "1.27"
+    ]
+  },
+  {
+    "id": "1.30",
+    "latin": "Intellectus actu finitus aut actu infinitus Dei attributa Deique affectiones comprehendere debet et nihil aliud.",
+    "english": "Intellect, in function (actu) finite, or in function infinite, must comprehend the attributes of God and the modifications of God, and nothing else.",
+    "proof": "Idea vera debet convenire cum suo ideato (per axioma 6) hoc est (ut per se notum) id quod in intellectu objective continetur, debet necessario in natura dari. Atqui in natura (per corollarium I propositionis 14) non nisi una substantia datur nempe Deus nec ullæ aliæ affectiones (per propositionem 15) quam quæ in Deo sunt et quæ (per eandem propositionem) sine Deo nec esse nec concipi possunt; ergo intellectus actu finitus aut actu infinitus Dei attributa Deique affectiones comprehendere debet et nihil aliud.",
+    "cites": [
+      "1.14",
+      "1.15"
+    ]
+  },
+  {
+    "id": "1.31",
+    "latin": "Intellectus actu sive is finitus sit sive infinitus, ut et voluntas, cupiditas, amor etc. ad Naturam naturatam, non vero ad naturantem referri debent.",
+    "english": "The intellect in function, whether finite or infinite, as will, desire, love, &c., should be referred to passive nature and not to active nature.",
+    "proof": "Per intellectum enim (ut per se notum) non intelligimus absolutam cogitationem sed certum tantum modum cogitandi, qui modus ab aliis scilicet cupiditate, amore, etc. differt adeoque (per definitionem 5) per absolutam cogitationem concipi debet nempe (per propositionem 15 et definitionem 6) per aliquod Dei attributum quod æternam et infinitam cogitationis essentiam exprimit, ita concipi debet ut sine ipso nec esse nec concipi possit ac propterea (per scholium propositionis 29) ad Naturam naturatam, non vero naturantem referri debet ut etiam reliqui modi cogitandi.",
+    "cites": [
+      "1.15",
+      "1.29"
+    ]
+  },
+  {
+    "id": "1.32",
+    "latin": "Voluntas non potest vocari causa libera sed tantum necessaria.",
+    "english": "Will cannot be called a free cause, but only a necessary cause.",
+    "proof": "Voluntas certus tantum cogitandi modus est sicuti intellectus adeoque (per propositionem 28) unaquæque volitio non potest existere neque ad operandum determinari nisi ab alia causa determinetur et hæc rursus ab alia et sic porro in infinitum. Quod si voluntas infinita supponatur, debet etiam ad existendum et operandum determinari a Deo, non quatenus substantia absolute infinita est sed quatenus attributum habet quod infinitam et æternam cogitationis essentiam exprimit (per propositionem 23). Quocunque igitur modo sive finita sive infinita concipiatur, causam requirit a qua ad existendum et operandum determinetur adeoque (per definitionem 7) non potest dici causa libera sed tantum necessaria vel coacta.",
+    "cites": [
+      "1.23",
+      "1.28"
+    ]
+  },
+  {
+    "id": "1.33",
+    "latin": "Res nullo alio modo neque alio ordine a Deo produci potuerunt quam productæ sunt.",
+    "english": "Things could not have been brought into being by God in any manner or in any order different from that which has in fact obtained.",
+    "proof": "Res enim omnes ex data Dei natura necessario sequutæ sunt (per propositionem 16) et ex necessitate naturæ Dei determinatæ sunt ad certo modo existendum et operandum (per propositionem 29). Si itaque res alterius naturæ potuissent esse vel alio modo ad operandum determinari ut naturæ ordo alius esset, ergo Dei etiam natura alia posset esse quam jam est ac proinde (per propositionem 11) illa etiam deberet existere et consequenter duo vel plures possent dari Dii, quod (per corollarium I propositionis 14) est absurdum. Quapropter res nullo alio modo neque alio ordine etc.",
+    "cites": [
+      "1.11",
+      "1.14",
+      "1.16",
+      "1.29"
+    ]
+  },
+  {
+    "id": "1.34",
+    "latin": "Dei potentia est ipsa ipsius essentia.",
+    "english": "God's power is identical with his essence.",
+    "proof": "Ex sola enim necessitate Dei essentiæ sequitur Deum esse causam sui (per propositionem 11) et (per propositionem 16 ejusque corollarium) omnium rerum. Ergo potentia Dei qua ipse et omnia sunt et agunt, est ipsa ipsius essentia.",
+    "cites": [
+      "1.11",
+      "1.16"
+    ]
+  },
+  {
+    "id": "1.35",
+    "latin": "Quicquid concipimus in Dei potestate esse, id necessario est.",
+    "english": "Whatsoever we conceive to be in the power of God, necessarily exists.",
+    "proof": "Quicquid enim in Dei potestate est, id (per propositionem præcedentem) in ejus essentia ita debet comprehendi ut ex ea necessario sequatur adeoque necessario est.",
+    "cites": [
+      "1.34"
+    ]
+  },
+  {
+    "id": "1.36",
+    "latin": "Nihil existit ex cujus natura aliquis effectus non sequatur.",
+    "english": "There is no cause from whose nature some effect does not follow.",
+    "proof": "Quicquid existit, Dei naturam sive essentiam certo et determinato modo exprimit (per corollarium propositionis 25) hoc est (per propositionem 34) quicquid existit, Dei potentiam quæ omnium rerum causa est, certo et determinato modo exprimit adeoque (per propositionem 16) ex eo aliquis effectus sequi debet.",
+    "cites": [
+      "1.16",
+      "1.25",
+      "1.34"
+    ]
+  },
+  {
+    "id": "2.1",
+    "latin": "Cogitatio attributum Dei est sive Deus est res cogitans.",
+    "english": "Thought is an attribute of God, or God is a thinking thing.",
+    "proof": "Singulares cogitationes sive hæc et illa cogitatio modi sunt qui Dei naturam certo et determinato modo exprimunt (per corollarium propositionis 25 partis I). Competit ergo Deo (per definitionem 5 partis I) attributum cujus conceptum singulares omnes cogitationes involvunt, per quod etiam concipiuntur. Est igitur cogitatio unum ex infinitis Dei attributis quod Dei æternam et infinitam essentiam exprimit (vide definitionem 6 partis I) sive Deus est res cogitans.",
+    "cites": [
+      "1.25"
+    ]
+  },
+  {
+    "id": "2.2",
+    "latin": "Extensio attributum Dei est sive Deus est res extensa.",
+    "english": "Extension is an attribute of God, or God is an extended thing.",
+    "proof": "Hujus eodem modo procedit ac demonstratio præcedentis propositionis.",
+    "cites": [
+      "2.1"
+    ]
+  },
+  {
+    "id": "2.3",
+    "latin": "In Deo datur necessario idea tam ejus essentiæ quam omnium quæ ex ipsius essentia necessario sequuntur.",
+    "english": "In God there is necessarily the idea not only of his essence, but also of all things which necessarily follow from his essence.",
+    "proof": "Deus enim (per propositionem 1 hujus) infinita infinitis modis cogitare sive (quod idem est per propositionem 16 partis I) ideam suæ essentiæ et omnium quæ necessario ex ea sequuntur, formare potest. Atqui omne id quod in Dei potestate est, necessario est (per propositionem 35 partis I); ergo datur necessario talis idea et (per propositionem 15 partis I) non nisi in Deo.",
+    "cites": [
+      "1.15",
+      "1.16",
+      "1.35",
+      "2.1"
+    ]
+  },
+  {
+    "id": "2.4",
+    "latin": "Idea Dei ex qua infinita infinitis modis sequuntur, unica tantum esse potest.",
+    "english": "The idea of God, from which an infinite number of things follow in infinite ways, can only be one.",
+    "proof": "Intellectus infinitus nihil præter Dei attributa ejusque affectiones comprehendit (per propositionem 30 partis I). Atqui Deus est unicus (per corollarium I propositionis 14 partis I). Ergo idea Dei ex qua infinita infinitis modis sequuntur, unica tantum esse potest.",
+    "cites": [
+      "1.14",
+      "1.30"
+    ]
+  },
+  {
+    "id": "2.5",
+    "latin": "Esse formale idearum Deum quatenus tantum ut res cogitans consideratur, pro causa agnoscit et non quatenus alio attributo explicatur. Hoc est tam Dei attributorum quam rerum singularium ideæ non ipsa ideata sive res perceptas pro causa efficiente agnoscunt sed ipsum Deum quatenus est res cogitans.",
+    "english": "The actual being of ideas owns God as its cause, only in so far as he is considered as a thinking thing, not in so far as he is unfolded in any other attribute ; that is, the ideas both of the attributes of God and of particular things do not own as their efficient cause their objects (ideata) or the things perceived, but God himself in so far as he is a thinking thing.",
+    "proof": "Patet quidem ex propositione 3 hujus. Ibi enim concludebamus Deum ideam suæ essentiæ et omnium quæ ex ea necessario sequuntur, formare posse ex hoc solo nempe quod Deus est res cogitans et non ex eo quod sit suæ ideæ objectum. Quare esse formale idearum Deum quatenus est res cogitans, pro causa agnoscit. Sed aliter hoc modo demonstratur. Esse formale idearum modus est cogitandi (ut per se notum) hoc est (per corollarium propositionis 25 partis I) modus qui Dei naturam quatenus est res cogitans, certo modo exprimit adeoque (per propositionem 10 partis I) nullius alterius attributi Dei conceptum involvit et consequenter (per axioma 4 partis I) nullius alterius attributi nisi cogitationis est effectus adeoque esse formale idearum Deum quatenus tantum ut res cogitans consideratur etc.",
+    "cites": [
+      "1.10",
+      "1.25",
+      "2.3"
+    ]
+  },
+  {
+    "id": "2.6",
+    "latin": "Cujuscunque attributi modi Deum quatenus tantum sub illo attributo cujus modi sunt et non quatenus sub ullo alio consideratur, pro causa habent.",
+    "english": "The modes of any given attribute are caused by God, in so far as he is considered through the attribute of which they are modes, and not in so far as he is considered through any other attribute.",
+    "proof": "Unumquodque enim attributum per se absque alio concipitur (per propositionem 10 partis I). Quare uniuscujusque attributi modi conceptum sui attributi, non autem alterius involvunt adeoque (per axioma 4 partis I) Deum quatenus tantum sub illo attributo cujus modi sunt et non quatenus sub ullo alio consideratur, pro causa habent.",
+    "cites": [
+      "1.10"
+    ]
+  },
+  {
+    "id": "2.7",
+    "latin": "ordo et connexio idearum idem est ac ordo et connexio rerum.",
+    "english": "The order and connection of ideas is the same as the order and connection of things.",
+    "proof": "Patet ex axiomate 4 partis I. Nam cujuscunque causati idea a cognitione causæ cujus est effectus, dependet.",
+    "cites": []
+  },
+  {
+    "id": "2.8",
+    "latin": "Ideæ rerum singularium sive modorum non existentium ita debent comprehendi in Dei infinita idea ac rerum singularium sive modorum essentiæ formales in Dei attributis continentur.",
+    "english": "The ideas of particular things, or of modes, that do not exist, must be comprehended in the infinite idea of God, in the same way as the formal essences of particular things or modes are contained in the attributes of God.",
+    "proof": "Hæc propositio patet ex præcedenti sed intelligitur clarius ex præcedenti scholio.",
+    "cites": [
+      "2.7"
+    ]
+  },
+  {
+    "id": "2.9",
+    "latin": "Idea rei singularis actu existentis Deum pro causa habet non quatenus infinitus est sed quatenus alia rei singularis actu existentis idea affectus consideratur cujus etiam Deus est causa quatenus alia tertia affectus est et sic in infinitum.",
+    "english": "The idea of an individual thing actually existing is caused by God, not in so far as he is infinite, but in so far as he is considered as affected by another idea of a thing actually existing, of which he is the cause, in so far as he is affected by a third idea, and so on to infinity.",
+    "proof": "Idea rei singularis actu existentis modus singularis cogitandi est et a reliquis distinctus (per corollarium et scholium propositionis 8 hujus) adeoque (per propositionem 6 hujus) Deum quatenus est tantum res cogitans, pro causa habet. At non (per propositionem 28 partis I) quatenus est res absolute cogitans sed quatenus alio cogitandi modo affectus consideratur et hujus etiam Deus est causa quatenus alio cogitandi modo affectus est et sic in infinitum. Atqui ordo et connexio idearum (per propositionem 7 hujus) idem est ac ordo et connexio causarum; ergo unius singularis ideæ alia idea sive Deus quatenus alia idea affectus consideratur, est causa et hujus etiam quatenus alia affectus est et sic in infinitum.",
+    "cites": [
+      "1.28",
+      "2.6",
+      "2.7",
+      "2.8"
+    ]
+  },
+  {
+    "id": "2.10",
+    "latin": "Ad essentiam hominis non pertinet esse substantiæ sive substantia formam hominis non constituit.",
+    "english": "The being of substance does not appertain to the essence of man—in other words, substance does not constitute the actual being of man.",
+    "proof": "Esse enim substantiæ involvit necessariam existentiam (per propositionem 7 partis I). Si igitur ad hominis essentiam pertineret esse substantiæ, data ergo substantia, daretur necessario homo (per definitionem 2 hujus) et consequenter homo necessario existeret, quod (per axioma 1 hujus) est absurdum. Ergo etc.",
+    "cites": [
+      "1.7"
+    ]
+  },
+  {
+    "id": "2.11",
+    "latin": "Primum quod actuale mentis humanæ esse constituit, nihil aliud est quam idea rei alicujus singularis actu existentis.",
+    "english": "The first element, which constitutes the actual being of the human mind, is the idea of some particular thing actually existing.",
+    "proof": "Essentia hominis (per corollarium præcedentis propositionis) a certis Dei attributorum modis constituitur nempe (per axioma 2 hujus) a modis cogitandi quorum omnium (per axioma 3 hujus) idea natura prior est et ea data reliqui modi (quibus scilicet idea natura prior est) in eodem debent esse individuo (per axioma 3 hujus). Atque adeo idea primum est quod humanæ mentis esse constituit. At non idea rei non existentis. Nam tum (per corollarium propositionis 8 hujus) ipsa idea non potest dici existere; erit ergo idea rei actu existentis. At non rei infinitæ. Res namque infinita (per propositiones 21 et 22 partis I) debet semper necessario existere; atqui hoc (per axioma 1 hujus) est absurdum; ergo primum quod esse humanæ mentis actuale constituit, est idea rei singularis actu existentis.",
+    "cites": [
+      "1.21",
+      "1.22",
+      "2.8",
+      "2.10"
+    ]
+  },
+  {
+    "id": "2.12",
+    "latin": "Quicquid in objecto ideæ humanam mentem constituentis contingit, id ab humana mente debet percipi sive ejus rei dabitur in mente necessario idea hoc est si objectum ideæ humanam mentem constituentis sit corpus, nihil in eo corpore poterit contingere quod a mente non percipiatur.",
+    "english": "Whatsoever comes to pass in the object of the idea, which constitutes the human mind, must be perceived by the human mind, or there will necessarily be an idea in the human mind of the said occurrence. That is, if the object of the idea constituting the human mind be a body, nothing can take place in that body without being perceived by the mind.",
+    "proof": "Quicquid enim in objecto cujuscunque ideæ contingit, ejus rei datur necessario in Deo cognitio (per corollarium propositionis 9 hujus) quatenus ejusdem objecti idea affectus consideratur hoc est (per propositionem 11 hujus) quatenus mentem alicujus rei constituit. Quicquid igitur in objecto ideæ humanam mentem constituentis contingit, ejus datur necessario in Deo cognitio quatenus naturam humanæ mentis constituit hoc est (per corollarium propositionis 11 hujus) ejus rei cognitio erit necessario in mente sive mens id percipit.",
+    "cites": [
+      "2.9",
+      "2.11"
+    ]
+  },
+  {
+    "id": "2.13",
+    "latin": "Objectum ideæ humanam mentem constituentis est corpus sive certus extensionis modus actu existens et nihil aliud.",
+    "english": "The object of the idea constituting the human mind is the body, in other words a certain mode of extension which actually exists, and nothing else.",
+    "proof": "Si enim corpus non esset humanæ mentis objectum, ideæ affectionum corporis non essent in Deo (per corollarium propositionis 9 hujus) quatenus mentem nostram sed quatenus alterius rei mentem constitueret hoc est (per corollarium propositionis 11 hujus) ideæ affectionum corporis non essent in nostra mente; atqui (per axioma 4 hujus) ideas affectionum corporis habemus. Ergo objectum ideæ humanam mentem constituentis est corpus idque (per propositionem 11 hujus) actu existens. Deinde si præter corpus etiam aliud esset mentis objectum, cum nihil (per propositionem 36 partis I) existat ex quo aliquis effectus non sequatur, deberet (per propositionem 12 hujus) necessario alicujus ejus effectus idea in mente nostra dari; atqui (per axioma 5 hujus) nulla ejus idea datur. Ergo objectum nostræ mentis est corpus existens et nihil aliud.",
+    "cites": [
+      "1.36",
+      "2.9",
+      "2.11",
+      "2.12"
+    ]
+  },
+  {
+    "id": "2.14",
+    "latin": "Mens humana apta est ad plurima percipiendum et eo aptior quo ejus corpus pluribus modis disponi potest.",
+    "english": "The human mind is capable of perceiving a great number of things, and is so in proportion as its body is capable of receiving a great number of impressions.",
+    "proof": "Corpus enim humanum (per postulata 3 et 6) plurimis modis a corporibus externis afficitur disponiturque ad corpora externa plurimis modis afficiendum. At omnia quæ in corpore humano contingunt (per propositionem 12 hujus) mens humana percipere debet; est ergo mens humana apta ad plurima percipiendum et eo aptior etc.",
+    "cites": [
+      "2.12"
+    ]
+  },
+  {
+    "id": "2.15",
+    "latin": "Idea quæ esse formale humanæ mentis constituit non est simplex sed ex plurimis ideis composita.",
+    "english": "The idea, which constitutes the actual being of the human mind, is not simple, but compounded of a great number of ideas.",
+    "proof": "Idea quæ esse formale humanæ mentis constituit, est idea corporis (per propositionem 13 hujus) quod (per postulatum 1) ex plurimis valde compositis individuis componitur. At cujuscunque individui corpus componentis datur necessario (per corollarium propositionis 8 hujus) in Deo idea; ergo (per propositionem 7 hujus) idea corporis humani ex plurimis hisce partium componentium ideis est composita.",
+    "cites": [
+      "2.7",
+      "2.8",
+      "2.13"
+    ]
+  },
+  {
+    "id": "2.16",
+    "latin": "Idea cujuscunque modi quo corpus humanum a corporibus externis afficitur, involvere debet naturam corporis humani et simul naturam corporis externi.",
+    "english": "The idea of every mode, in which the human body is affected by external bodies, must involve the nature of the human body, and also the nature of the external body.",
+    "proof": "Omnes enim modi quibus corpus aliquod afficitur ex natura corporis affecti et simul ex natura corporis afficientis sequuntur (per axioma 1 post corollarium lemmatis 3) : quare eorum idea (per axioma 4 partis I) utriusque corporis naturam necessario involvet adeoque idea cujuscunque modi quo corpus humanum a corpore externo afficitur, corporis humani et corporis externi naturam involvit.",
+    "cites": []
+  },
+  {
+    "id": "2.17",
+    "latin": "Si humanum corpus affectum est modo qui naturam corporis alicujus externi involvit, mens humana idem corpus externum ut actu existens vel ut sibi præsens contemplabitur donec corpus afficiatur affectu qui ejusdem corporis existentiam vel præsentiam secludat.",
+    "english": "If the human body is affected in a manner which involves the nature of any external body, the human mind will regard the said external body as actually existing, or as present to itself, until the human body be affected in such a way, as to exclude the existence or the presence of the said external body.",
+    "proof": "Patet. Nam quamdiu corpus humanum sic affectum est tamdiu mens humana (per propositionem 12 hujus) hanc corporis affectionem contemplabitur hoc est (per propositionem præcedentem) ideam habebit modi actu existentis quæ naturam corporis externi involvit hoc est ideam quæ existentiam vel præsentiam naturæ corporis externi non secludit sed ponit adeoque mens (per corollarium I præcedentis) corpus externum ut actu existens vel ut præsens contemplabitur donec afficiatur etc.",
+    "cites": [
+      "2.12",
+      "2.16"
+    ]
+  },
+  {
+    "id": "2.18",
+    "latin": "Si corpus humanum a duobus vel pluribus corporibus simul affectum fuerit semel, ubi mens postea eorum aliquod imaginabitur, statim et aliorum recordabitur.",
+    "english": "If the human body has once been affected by two or more bodies at the same time, when the mind afterwards imagines any of them, it will straightway remember the others also.",
+    "proof": "Mens (per corollarium præcedentis) corpus aliquod ea de causa imaginatur quia scilicet humanum corpus a corporis externi vestigiis eodem modo afficitur disponiturque ac affectum est cum quædam ejus partes ab ipso corpore externo fuerunt impulsæ sed (per hypothesin) corpus tum ita fuit dispositum ut mens duo simul corpora imaginaretur; ergo jam etiam duo simul imaginabitur atque mens ubi alterutrum imaginabitur, statim et alterius recordabitur.",
+    "cites": [
+      "2.17"
+    ]
+  },
+  {
+    "id": "2.19",
+    "latin": "Mens humana ipsum humanum corpus non cognoscit nec ipsum existere scit nisi per ideas affectionum quibus corpus afficitur.",
+    "english": "The human mind has no knowledge of the body, and does not know it to exist, save through the ideas of the modifications whereby the body is affected.",
+    "proof": "Mens enim humana est ipsa idea sive cognitio corporis humani (per propositionem 13 hujus) quæ (per propositionem 9 hujus) in Deo quidem est quatenus alia rei singularis idea affectus consideratur vel quia (per postulatum 4) corpus humanum plurimis corporibus indiget a quibus continuo quasi regeneratur et ordo et connexio idearum idem est (per propositionem 7 hujus) ac ordo et connexio causarum, erit hæc idea in Deo quatenus plurimarum rerum singularium ideis affectus consideratur. Deus itaque ideam corporis humani habet sive corpus humanum cognoscit quatenus plurimis aliis ideis affectus est et non quatenus naturam humanæ mentis constituit hoc est (per corollarium propositionis 11 hujus) mens humana corpus humanum non cognoscit. At ideæ affectionum corporis in Deo sunt quatenus humanæ mentis naturam constituit sive mens humana easdem affectiones percipit (per propositionem 12 hujus) et consequenter (per propositionem 16 hujus) ipsum corpus humanum idque (per propositionem 17 hujus) ut actu existens; percipit ergo eatenus tantum mens humana ipsum humanum corpus.",
+    "cites": [
+      "2.7",
+      "2.9",
+      "2.11",
+      "2.12",
+      "2.13",
+      "2.16",
+      "2.17"
+    ]
+  },
+  {
+    "id": "2.20",
+    "latin": "Mentis humanæ datur etiam in Deo idea sive cognitio quæ in Deo eodem modo sequitur et ad Deum eodem modo refertur ac idea sive cognitio corporis humani.",
+    "english": "The idea or knowledge of the human mind is also in God, following in God in the same manner, and being referred to God in the same manner, as the idea or knowledge of the human body.",
+    "proof": "Cogitatio attributum Dei est (per propositionem 1 hujus) adeoque (per propositionem 3 hujus) tam ejus quam omnium ejus affectionum et consequenter (per propositionem 11 hujus) mentis etiam humanæ debet necessario in Deo dari idea. Deinde hæc mentis idea sive cognitio non sequitur in Deo dari quatenus infinitus sed quatenus alia rei singularis idea affectus est (per propositionem 9 hujus). Sed ordo et connexio idearum idem est ac ordo et connexio causarum (per propositionem 7 hujus); sequitur ergo hæc mentis idea sive cognitio in Deo et ad Deum eodem modo refertur ac idea sive cognitio corporis.",
+    "cites": [
+      "2.1",
+      "2.3",
+      "2.7",
+      "2.9",
+      "2.11"
+    ]
+  },
+  {
+    "id": "2.21",
+    "latin": "Hæc mentis idea eodem modo unita est menti ac ipsa mens unita est corpori.",
+    "english": "This idea of the mind is united to the mind in the same way as the mind is united to the body.",
+    "proof": "Mentem unitam esse corpori ex eo ostendimus quod scilicet corpus mentis sit objectum (vide propositiones 12 et 13 hujus) adeoque per eandem illam rationem idea mentis cum suo objecto hoc est cum ipsa mente eodem modo unita esse debet ac ipsa mens unita est corpori.",
+    "cites": [
+      "2.12",
+      "2.13"
+    ]
+  },
+  {
+    "id": "2.22",
+    "latin": "Mens humana non tantum corporis affectiones sed etiam harum affectionum ideas percipit.",
+    "english": "The human mind perceives not only the modifications of the body, but also the ideas of such modifications.",
+    "proof": "Affectionum idearum ideæ in Deo eodem modo sequuntur et ad Deum eodem modo referuntur ac ipsæ affectionum ideæ; quod eodem modo demonstratur ac propositio 20 hujus. At ideæ affectionum corporis in mente humana sunt (per propositionem 12 hujus) hoc est (per corollarium propositionis 11 hujus) in Deo quatenus humanæ mentis essentiam constituit; ergo harum idearum ideæ in Deo erunt quatenus humanæ mentis cognitionem sive ideam habet hoc est (per propositionem 21 hujus) in ipsa mente humana quæ propterea non tantum corporis affectiones sed earum etiam ideas percipit.",
+    "cites": [
+      "2.11",
+      "2.12",
+      "2.20",
+      "2.21"
+    ]
+  },
+  {
+    "id": "2.23",
+    "latin": "Mens se ipsam non cognoscit nisi quatenus corporis affectionum ideas percipit.",
+    "english": "The mind does not know itself, except in so far as it perceives the ideas of the modifications of the body.",
+    "proof": "Mentis idea sive cognitio (per propositionem 20 hujus) in Deo eodem modo sequitur et ad Deum eodem modo refertur ac corporis idea sive cognitio. At quoniam (per propositionem 19 hujus) mens humana ipsum humanum corpus non cognoscit hoc est (per corollarium propositionis 11 hujus) quoniam cognitio corporis humani ad Deum non refertur quatenus humanæ mentis naturam constituit; ergo nec cognitio mentis ad Deum refertur quatenus essentiam mentis humanæ constituit atque adeo (per idem corollarium propositionis 11 hujus) mens humana eatenus se ipsam non cognoscit. Deinde affectionum quibus corpus afficitur ideæ naturam ipsius corporis humani involvunt (per propositionem 16 hujus) hoc est (per propositionem 13 hujus) cum natura mentis conveniunt; quare harum idearum cognitio cognitionem mentis necessario involvet; at (per propositionem præcedentem) harum idearum cognitio in ipsa humana mente est; ergo mens humana eatenus tantum se ipsam novit.",
+    "cites": [
+      "2.11",
+      "2.13",
+      "2.16",
+      "2.19",
+      "2.20",
+      "2.22"
+    ]
+  },
+  {
+    "id": "2.24",
+    "latin": "Mens humana partium corpus humanum componentium adæquatam cognitionem non involvit.",
+    "english": "The human mind does not involve an adequate knowledge of the parts composing the human body.",
+    "proof": "Partes corpus humanum componentes ad essentiam ipsius corporis non pertinent nisi quatenus motus suos certa quadam ratione invicem communicant (vide definitionem post corollarium lemmatis 3) et non quatenus ut individua absque relatione ad humanum corpus considerari possunt. Sunt enim partes humani corporis (per postulatum 1) valde composita individua quorum partes (per lemma 4) a corpore humano, servata omnino ejusdem natura et forma, segregari possunt motusque suos (vide axioma 1 post lemma 3) aliis corporibus alia ratione communicare adeoque (per propositionem 3 hujus) cujuscunque partis idea sive cognitio in Deo erit et quidem (per propositionem 9 hujus) quatenus affectus consideratur alia idea rei singularis, quæ res singularis ipsa parte ordine naturæ prior est (per propositionem 7 hujus). Quod idem præterea etiam de quacunque parte ipsius individui corpus humanum componentis est dicendum adeoque cujuscunque partis corpus humanum componentis cognitio in Deo est quatenus plurimis rerum ideis affectus est et non quatenus corporis humani tantum habet ideam hoc est (per propositionem 13 hujus) ideam quæ humanæ mentis naturam constituit atque adeo (per corollarium propositionis 11 hujus) humana mens partium corpus humanum componentium adæquatam cognitionem non involvit.",
+    "cites": [
+      "2.3",
+      "2.7",
+      "2.9",
+      "2.11",
+      "2.13"
+    ]
+  },
+  {
+    "id": "2.25",
+    "latin": "Idea cujuscunque affectionis corporis humani adæquatam corporis externi cognitionem non involvit.",
+    "english": "The idea of each modification of the human body does not involve an adequate knowledge of the external body.",
+    "proof": "Ideam affectionis corporis humani eatenus corporis externi naturam involvere ostendimus (vide propositionem 16 hujus) quatenus externum ipsum humanum corpus certo quodam modo determinat. At quatenus externum corpus individuum est quod ad corpus humanum non refertur, ejus idea sive cognitio in Deo est (per propositionem 9 hujus) quatenus Deus affectus consideratur alterius rei idea quæ (per propositionem 7 hujus) ipso corpore externo prior est natura. Quare corporis externi adæquata cognitio in Deo non est quatenus ideam affectionis humani corporis habet sive idea affectionis corporis humani adæquatam corporis externi cognitionem non involvit.",
+    "cites": [
+      "2.7",
+      "2.9",
+      "2.16"
+    ]
+  },
+  {
+    "id": "2.26",
+    "latin": "Mens humana nullum corpus externum ut actu existens percipit nisi per ideas affectionum sui corporis.",
+    "english": "The human mind does not perceive any external body as actually existing, except through the ideas of the modifications of its own body.",
+    "proof": "Si a corpore aliquo externo corpus humanum nullo modo affectum est, ergo (per propositionem 7 hujus) nec idea corporis humani hoc est (per propositionem 13 hujus) nec mens humana idea existentiæ illius corporis ullo etiam modo affecta est sive existentiam illius corporis externi ullo modo percipit. At quatenus corpus humanum a corpore aliquo externo aliquo modo afficitur eatenus (per propositionem 16 hujus cum corollario I ejusdem) corpus externum percipit.",
+    "cites": [
+      "2.7",
+      "2.13",
+      "2.16"
+    ]
+  },
+  {
+    "id": "2.27",
+    "latin": "Idea cujuscunque affectionis corporis humani adæquatam ipsius humani corporis cognitionem non involvit.",
+    "english": "The idea of each modification of the human body does not involve an adequate knowledge of the human body itself.",
+    "proof": "Quælibet idea cujuscunque affectionis humani corporis eatenus naturam corporis humani involvit quatenus ipsum humanum corpus certo quodam modo affici consideratur (vide propositionem 16 hujus). At quatenus corpus humanum individuum est quod multis aliis modis affici potest, ejus idea etc. Vide demonstrationem propositionis 25 hujus.",
+    "cites": [
+      "2.16",
+      "2.25"
+    ]
+  },
+  {
+    "id": "2.28",
+    "latin": "Ideæ affectionum corporis humani quatenus ad humanam mentem tantum referuntur, non sunt claræ et distinctæ sed confusæ.",
+    "english": "The ideas of the modifications of the human body, in so far as they have reference only to the human mind, are not clear and distinct, but confused.",
+    "proof": "Ideæ enim affectionum corporis humani tam corporum externorum quam ipsius humani corporis naturam involvunt (per propositionem 16 hujus) nec tantum corporis humani sed ejus etiam partium naturam involvere debent; affectiones namque modi sunt (per postulatum 3) quibus partes corporis humani et consequenter totum corpus afficitur. At (per propositiones 24 et 25 hujus) corporum externorum adæquata cognitio ut et partium corpus humanum componentium in Deo non est quatenus humana mente sed quatenus aliis ideis affectus consideratur. Sunt ergo hæ affectionum ideæ quatenus ad solam humanam mentem referuntur, veluti consequentiæ absque præmissis hoc est (ut per se notum) ideæ confusæ.",
+    "cites": [
+      "2.16",
+      "2.24",
+      "2.25"
+    ]
+  },
+  {
+    "id": "2.29",
+    "latin": "Idea ideæ cujuscunque affectionis corporis humani adæquatam humanæ mentis cognitionem non involvit.",
+    "english": "The idea of the idea of each modification of the human body does not involve an adequate knowledge of the human mind.",
+    "proof": "Idea enim affectionis corporis humani (per propositionem 27 hujus) adæquatam ipsius corporis cognitionem non involvit sive ejus naturam adæquate non exprimit hoc est (per propositionem 13 hujus) cum natura mentis non convenit adæquate adeoque (per axioma 6 partis I) hujus ideæ idea adæquate humanæ mentis naturam non exprimit sive adæquatam ejus cognitionem non involvit.",
+    "cites": [
+      "2.13",
+      "2.27"
+    ]
+  },
+  {
+    "id": "2.30",
+    "latin": "Nos de duratione nostri corporis nullam nisi admodum inadæquatam cognitionem habere possumus.",
+    "english": "We can only have a very inadequate knowledge of the duration of our body.",
+    "proof": "Nostri corporis duratio ab ejus essentia non dependet (per axioma 1 hujus) nec etiam ab absoluta Dei natura (per propositionem 21 partis I). Sed (per propositionem 28 partis I) ad existendum et operandum determinatur a talibus causis quæ etiam ab aliis determinatæ sunt ad existendum et operandum certa ac determinata ratione et hæ iterum ab aliis et sic in infinitum. Nostri igitur corporis duratio a communi naturæ ordine et rerum constitutione pendet. Qua autem ratione constitutæ sint, ejus rei adæquata cognitio datur in Deo quatenus earum omnium ideas et non quatenus tantum humani corporis ideam habet (per corollarium propositionis 9 hujus); quare cognitio durationis nostri corporis est in Deo admodum inadæquata quatenus tantum naturam mentis humanæ constituere consideratur hoc est (per corollarium propositionis 11 hujus) hæc cognitio est in nostra mente admodum inadæquata.",
+    "cites": [
+      "1.21",
+      "1.28",
+      "2.9",
+      "2.11"
+    ]
+  },
+  {
+    "id": "2.31",
+    "latin": "Nos de duratione rerum singularium quæ extra nos sunt, nullam nisi admodum inadæquatam cognitionem habere possumus.",
+    "english": "We can only have a very inadequate knowledge of the duration of particular things external to ourselves.",
+    "proof": "Unaquæque enim res singularis sicuti humanum corpus ab alia re singulari determinari debet ad existendum et operandum certa ac determinata ratione et hæc iterum ab alia et sic in infinitum (per propositionem 28 partis I). Cum autem ex hac communi rerum singularium proprietate in præcedenti propositione demonstraverimus nos de duratione nostri corporis non nisi admodum inadæquatam cognitionem habere, ergo hoc idem de rerum singularium duratione erit concludendum quod scilicet ejus non nisi admodum inadæquatam cognitionem habere possumus.",
+    "cites": [
+      "1.28",
+      "2.30"
+    ]
+  },
+  {
+    "id": "2.32",
+    "latin": "Omnes ideæ quatenus ad Deum referuntur, veræ sunt.",
+    "english": "All ideas, in so far as they are referred to God, are true.",
+    "proof": "Omnes enim ideæ quæ in Deo sunt, cum suis ideatis omnino conveniunt (per corollarium propositionis 7 hujus) adeoque (per axioma 6 partis I) omnes veræ sunt.",
+    "cites": [
+      "2.7"
+    ]
+  },
+  {
+    "id": "2.33",
+    "latin": "Nihil in ideis positivum est propter quod falsæ dicuntur.",
+    "english": "There is nothing positive in ideas, which causes them to be called false.",
+    "proof": "Si negas, concipe si fieri potest, modum positivum cogitandi qui formam erroris sive falsitatis constituat. Hic cogitandi modus non potest esse in Deo (per propositionem præcedentem); extra Deum autem etiam nec esse nec concipi potest (per propositionem 15 partis I). Atque adeo nihil potest dari positivum in ideis propter quod falsæ dicuntur.",
+    "cites": [
+      "1.15",
+      "2.32"
+    ]
+  },
+  {
+    "id": "2.34",
+    "latin": "Omnis idea quæ in nobis est absoluta sive adæquata et perfecta, vera est.",
+    "english": "Every idea, which in us is absolute or adequate and perfect, is true.",
+    "proof": "Cum dicimus dari in nobis ideam adæquatam et perfectam, nihil aliud dicimus (per corollarium propositionis 11 hujus) quam quod in Deo quatenus nostræ mentis essentiam constituit, detur idea adæquata et perfecta et consequenter (per propositionem 32 hujus) nihil aliud dicimus quam quod talis idea sit vera.",
+    "cites": [
+      "2.11",
+      "2.32"
+    ]
+  },
+  {
+    "id": "2.35",
+    "latin": "Falsitas consistit in cognitionis privatione quam ideæ inadæquatæ sive mutilatæ et confusæ involvunt.",
+    "english": "Falsity consists in the privation of knowledge, which inadequate, fragmentary, or confused ideas involve.",
+    "proof": "Nihil in ideis positivum datur quod falsitatis formam constituat (per propositionem 33 hujus); at falsitas in absoluta privatione consistere nequit (mentes enim, non corpora errare nec falli dicuntur) neque etiam in absoluta ignorantia; diversa enim sunt ignorare et errare; quare in cognitionis privatione quam rerum inadæquata cognitio sive ideæ inadæquatæ et confusæ involvunt, consistit.",
+    "cites": [
+      "2.33"
+    ]
+  },
+  {
+    "id": "2.36",
+    "latin": "Ideæ inadæquatæ et confusæ eadem necessitate consequuntur ac adæquatæ sive claræ ac distinctæ ideæ.",
+    "english": "Inadequate and confused ideas follow by the same necessity, as adequate or clear and distinct ideas.",
+    "proof": "Ideæ omnes in Deo sunt (per propositionem 15 partis I) et quatenus ad Deum referuntur, sunt veræ (per propositionem 32 hujus) et (per corollarium propositionis 7 hujus) adæquatæ adeoque nullæ inadæquatæ nec confusæ sunt nisi quatenus ad singularem alicujus mentem referuntur (qua de re vide propositiones 24 et 28 hujus) adeoque omnes tam adæquatæ quam inadæquatæ eadem necessitate (per corollarium propositionis 6 hujus) consequuntur.",
+    "cites": [
+      "1.15",
+      "2.6",
+      "2.7",
+      "2.24",
+      "2.28",
+      "2.32"
+    ]
+  },
+  {
+    "id": "2.37",
+    "latin": "Id quod omnibus commune (de his vide supra lemma 2) quodque æque in parte ac in toto est, nullius rei singularis essentiam constituit.",
+    "english": "That which is common to all (cf. Lemma II., above), and which is equally in a part and in the whole, does not constitute the essence of any particular thing.",
+    "proof": "Si negas, concipe si fieri potest, id essentiam alicujus rei singularis constituere nempe essentiam B. Ergo (per definitionem 2 hujus) id sine B non poterit esse neque concipi; atqui hoc est contra hypothesin : ergo id ad essentiam B non pertinet nec alterius rei singularis essentiam constituit.",
+    "cites": []
+  },
+  {
+    "id": "2.38",
+    "latin": "Illa quæ omnibus communia quæque æque in parte ac in toto sunt, non possunt concipi nisi adæquate.",
+    "english": "Those things, which are common to all, and which are equally in a part and in the whole, cannot be conceived except adequately.",
+    "proof": "Sit A aliquid quod omnibus corporibus commune quodque æque in parte cujuscunque corporis ac in toto est. Dico A non posse concipi nisi adæquate. Nam ejus idea (per corollarium propositionis 7 hujus) erit necessario in Deo adæquata tam quatenus ideam corporis humani quam quatenus ideas habet ejusdem affectionum quæ (per propositiones 16, 25 et 27 hujus) tam corporis humani quam corporum externorum naturam ex parte involvunt hoc est (per propositiones 12 et 13 hujus) hæc idea erit necessario in Deo adæquata quatenus mentem humanam constituit sive quatenus ideas habet quæ in mente humana sunt; mens igitur (per corollarium propositionis 11 hujus) A necessario adæquate percipit idque tam quatenus se quam quatenus suum vel quodcunque externum corpus percipit nec A alio modo potest concipi.",
+    "cites": [
+      "2.7",
+      "2.11",
+      "2.12",
+      "2.13",
+      "2.16",
+      "2.25",
+      "2.27"
+    ]
+  },
+  {
+    "id": "2.39",
+    "latin": "Id quod corpori humano et quibusdam corporibus externis a quibus corpus humanum affici solet, commune est et proprium quodque in cujuscunque horum parte æque ac in toto est, ejus etiam idea erit in mente adæquata.",
+    "english": "That, which is common to and a property of the human body and such other bodies as are wont to affect the human body, and which is present equally in each part of either, or in the whole, will be represented by an adequate idea in the mind.",
+    "proof": "Sit A id quod corpori humano et quibusdam corporibus externis commune est et proprium quodque æque in humano corpore ac in iisdem corporibus externis et quod denique æque in cujuscunque corporis externi parte ac in toto est. Ipsius A dabitur in Deo idea adæquata (per corollarium propositionis 7 hujus) tam quatenus ideam corporis humani quam quatenus positorum corporum externorum ideas habet. Ponatur jam humanum corpus a corpore externo affici per id quod cum eo habet commune hoc est ab A; hujus affectionis idea proprietatem A involvet (per propositionem 16 hujus) atque adeo (per idem corollarium propositionis 7 hujus) idea hujus affectionis quatenus proprietatem A involvit, erit in Deo adæquata quatenus idea corporis humani affectus est hoc est (per propositionem 13 hujus) quatenus mentis humanæ naturam constituit adeoque (per corollarium propositionis 11 hujus) hæc idea est etiam in mente humana adæquata.",
+    "cites": [
+      "2.7",
+      "2.11",
+      "2.13",
+      "2.16"
+    ]
+  },
+  {
+    "id": "2.40",
+    "latin": "Quæcunque ideæ in mente sequuntur ex ideis quæ in ipsa sunt adæquatæ, sunt etiam adæquatæ.",
+    "english": "Whatsoever ideas in the mind follow from ideas which are therein adequate, are also themselves adequate.",
+    "proof": "Patet. Nam cum dicimus in mente humana ideam sequi ex ideis quæ in ipsa sunt adæquatæ, nihil aliud dicimus (per corollarium propositionis 11 hujus) quam quod in ipso divino intellectu detur idea cujus Deus est causa, non quatenus infinitus est nec quatenus plurimarum rerum singularium ideis affectus est sed quatenus tantum humanæ mentis essentiam constituit.",
+    "cites": [
+      "2.11"
+    ]
+  },
+  {
+    "id": "2.41",
+    "latin": "Cognitio primi generis unica est falsitatis causa, secundi autem et tertii est necessario vera.",
+    "english": "Knowledge of the first kind is the only source of falsity, knowledge of the second and third kinds is necessarily true.",
+    "proof": "Ad primi generis cognitionem illas omnes ideas diximus in præcedenti scholio pertinere quæ sunt inadæquatæ et confusæ atque adeo (per propositionem 35 hujus) hæc cognitio unica est falsitatis causa. Deinde ad cognitionem secundi et tertii illas pertinere diximus quæ sunt adæquatæ adeoque (per propositionem 34 hujus) est necessario vera.",
+    "cites": [
+      "2.34",
+      "2.35",
+      "2.40"
+    ]
+  },
+  {
+    "id": "2.42",
+    "latin": "Secundi et tertii et non primi generis cognitio docet nos verum a falso distinguere.",
+    "english": "Knowledge of the second and third kinds, not knowledge of the first kind, teaches us to distinguish the true from the false.",
+    "proof": "Hæc propositio per se patet. Qui enim inter verum et falsum scit distinguere, debet adæquatam veri et falsi habere ideam hoc est (per II scholium propositionis 40 hujus) verum et falsum secundo aut tertio cognitionis genere cognoscere.",
+    "cites": [
+      "2.40"
+    ]
+  },
+  {
+    "id": "2.43",
+    "latin": "Qui veram habet ideam, simul scit se veram habere ideam nec de rei veritate potest dubitare.",
+    "english": "He, who has a true idea, simultaneously knows that he has a true idea, and cannot doubt of the truth of the thing perceived.",
+    "proof": "Idea vera in nobis est illa quæ in Deo quatenus per naturam mentis humanæ explicatur, est adæquata (per corollarium propositionis 11 hujus). Ponamus itaque dari in Deo quatenus per naturam mentis humanæ explicatur, ideam adæquatam A. Hujus ideæ debet necessario dari etiam in Deo idea quæ ad Deum eodem modo refertur ac idea A (per propositionem 20 hujus cujus demonstratio universalis est). At idea A ad Deum referri supponitur quatenus per naturam mentis humanæ explicatur; ergo etiam idea ideæ A ad Deum eodem modo debet referri hoc est (per idem corollarium propositionis 11 hujus) hæc adæquata idea ideæ A erit in ipsa mente quæ ideam adæquatam A habet adeoque qui adæquatam habet ideam sive (per propositionem 34 hujus) qui vere rem cognoscit, debet simul suæ cognitionis adæquatam habere ideam sive veram cognitionem hoc est (ut per se manifestum) debet simul esse certus.",
+    "cites": [
+      "2.11",
+      "2.20",
+      "2.34"
+    ]
+  },
+  {
+    "id": "2.44",
+    "latin": "De natura rationis non est res ut contingentes sed ut necessarias contemplari.",
+    "english": "It is not in the nature of reason to regard things as contingent, but as necessary.",
+    "proof": "De natura rationis est res vere percipere (per propositionem 41 hujus) nempe (per axioma 6 partis I) ut in se sunt hoc est (per propositionem 29 partis I) non ut contingentes sed ut necessarias.",
+    "cites": [
+      "1.29",
+      "2.41"
+    ]
+  },
+  {
+    "id": "2.45",
+    "latin": "Unaquæque cujuscunque corporis vel rei singularis actu existentis idea Dei æternam et infinitam essentiam necessario involvit.",
+    "english": "Every idea of every body, or of every particular thing actually existing, necessarily involves the eternal and infinite essence of God.",
+    "proof": "Idea rei singularis actu existentis ipsius rei tam essentiam quam existentiam necessario involvit (per corollarium propositionis 8 hujus). At res singulares (per propositionem 15 partis I) non possunt sine Deo concipi sed quia (per propositionem 6 hujus) Deum pro causa habent quatenus sub attributo consideratur cujus res ipsæ modi sunt, debent necessario earum ideæ (per axioma 4 partis I) ipsarum attributi conceptum hoc est (per definitionem 6 partis I) Dei æternam et infinitam essentiam involvere.",
+    "cites": [
+      "1.15",
+      "2.6",
+      "2.8"
+    ]
+  },
+  {
+    "id": "2.46",
+    "latin": "Cognitio æternæ et infinitæ essentiæ Dei quam unaquæque idea involvit, est adæquata et perfecta.",
+    "english": "The knowledge of the eternal and infinite essence of God which every idea involves is adequate and perfect.",
+    "proof": "Demonstratio præcedentis propositionis universalis est et sive res ut pars sive ut totum consideretur, ejus idea sive totius sit sive partis (per propositionem præcedentem) Dei æternam et infinitam essentiam involvet. Quare id quod cognitionem æternæ et infinitæ essentiæ Dei dat, omnibus commune et æque in parte ac in toto est adeoque (per propositionem 38 hujus) erit hæc cognitio adæquata.",
+    "cites": [
+      "2.38",
+      "2.45"
+    ]
+  },
+  {
+    "id": "2.47",
+    "latin": "Mens humana adæquatam habet cognitionem æternæ et infinitæ essentiæ Dei.",
+    "english": "The human mind has an adequate knowledge of the eternal and infinite essence of God.",
+    "proof": "Mens humana ideas habet (per propositionem 22 hujus) ex quibus (per propositionem 23 hujus) se suumque corpus (per propositionem 19 hujus) et (per corollarium I propositionis 16 et per propositionem 17 hujus) corpora externa ut actu existentia percipit adeoque (per propositiones 45 et 46 hujus) cognitionem æternæ et infinitæ essentiæ Dei habet adæquatam.",
+    "cites": [
+      "2.16",
+      "2.17",
+      "2.19",
+      "2.22",
+      "2.23",
+      "2.45",
+      "2.46"
+    ]
+  },
+  {
+    "id": "2.48",
+    "latin": "In mente nulla est absoluta sive libera voluntas sed mens ad hoc vel illud volendum determinatur a causa quæ etiam ab alia determinata est et hæc iterum ab alia et sic in infinitum.",
+    "english": "In the mind there is no absolute or free will ; but the mind is determined to wish this or that by a cause, which has also been determined by another cause, and this last by another cause, and so on to infinity.",
+    "proof": "Mens certus et determinatus modus cogitandi est (per propositionem 11 hujus) adeoque (per corollarium II propositionis 17 partis I) suarum actionum non potest esse causa libera sive absolutam facultatem volendi et nolendi habere non potest sed ad hoc vel illud volendum (per propositionem 28 partis I) determinari debet a causa quæ etiam ab alia determinata est et hæc iterum ab alia etc.",
+    "cites": [
+      "1.17",
+      "1.28",
+      "2.11"
+    ]
+  },
+  {
+    "id": "2.49",
+    "latin": "In mente nulla datur volitio sive affirmatio et negatio præter illam quam idea quatenus idea est, involvit.",
+    "english": "There is in the mind no volition or affirmation and negation, save that which an idea, inasmuch as it is an idea, involves.",
+    "proof": "In mente (per propositionem præcedentem) nulla datur absoluta facultas volendi et nolendi sed tantum singulares volitiones nempe hæc et illa affirmatio et hæc et illa negatio. Concipiamus itaque singularem aliquam volitionem nempe modum cogitandi quo mens affirmat tres angulos trianguli æquales esse duobus rectis. Hæc affirmatio conceptum sive ideam trianguli involvit hoc est sine idea trianguli non potest concipi. Idem enim est si dicam quod A conceptum B debeat involvere ac quod A sine B non possit concipi. Deinde hæc affirmatio (per axioma 3 hujus) non potest etiam sine idea trianguli esse. Hæc ergo affirmatio sine idea trianguli nec esse nec concipi potest. Porro hæc trianguli idea hanc eandem affirmationem involvere debet nempe quod tres ejus anguli æquentur duobus rectis. Quare et vice versa hæc trianguli idea sine hac affirmatione nec esse nec concipi potest adeoque (per definitionem 2 hujus) hæc affirmatio ad essentiam ideæ trianguli pertinet nec aliud præter ipsam est. Et quod de hac volitione diximus (quandoquidem eam ad libitum sumpsimus) dicendum etiam est de quacunque volitione nempe quod præter ideam nihil sit.",
+    "cites": [
+      "2.48"
+    ]
+  }
+]
