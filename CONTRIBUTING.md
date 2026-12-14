@@ -27,7 +27,7 @@ python3 tools/build.py
 python3 tools/replicate.py
 ```
 
-Review the diff and include any regenerated [ledger](PROOFS.md), [inventory](writing/parts-i-ii.md) and [explorer](Ethica.html) in the same pull request. The replication tests preserve the index’s 105 statements and its classification counts. Explain any proposed change to those baselines.
+Review the diff and include any regenerated [ledger](PROOFS.md), [inventory](writing/parts-i-ii.md) and [explorer](Ethica.html) in the same pull request. The replication tests preserve the index’s 107 statements and its classification counts. Explain any proposed change to those baselines.
 
 For a clean check, stage the files you intend to commit. With Node.js and Playwright available, run the following from the checkout. This tests the Git index, so unstaged changes are excluded.
 

@@ -1,6 +1,6 @@
 import Ethica
 
-/- What fixes a judgment?  •  Preprint 1.0
+/- What Does It Take to Believe in Spinoza’s God?  •  Preprint 1.4
    Run lake env lean writing/Foundations.lean after lake build.
    Each entry prints the complete statement, including its hypotheses.
    The axiom audit for these declarations is part of tools/replicate.py. -/
@@ -12,6 +12,8 @@ import Ethica
 #check @Ethica.Proofs.I.substanceSharingCost
 #check @Ethica.Proofs.I.AttributeCuts.split
 #check @Ethica.Proofs.I.Models.withoutPairwise
+#check @Ethica.Proofs.I.monismCost
+#check @Ethica.Proofs.I.GroundAudit.independent
 
 -- §3 | Existence, production, dated consequence and observation
 #check @Ethica.Proofs.I.ExistenceAudit.atBearer

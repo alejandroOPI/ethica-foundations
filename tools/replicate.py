@@ -32,11 +32,13 @@ def verify():
             match = re.fullmatch(r"depends on axioms: \[(.*)\]", report)
             require(match and set(match[1].split(", ")) <= {"propext", "Classical.choice", "Quot.sound"}, name)
     # Check the statement inventory against both the edition and Lean.
+    subprocess.run(["lake", "env", "lean", "-DwarningAsError=true", "examples/TwoOfThree.lean"],
+                   cwd=ROOT, check=True)
     index = read("writing/Foundations.lean")
     labels = re.findall(r"^-- §(\d+) \|", index, re.M)
     require(labels == [str(i) for i in range(1, 17)], "Index sections")
     entries = re.findall(r"^#check @(\S+)$", index, re.M)
-    require(len(set(entries)) == len(entries) == 105,
+    require(len(set(entries)) == len(entries) == 107,
             "Index statement count")
     require(all(name in sigs for name in entries), "Missing theorem in the edition")
     require(Counter(row["status"] for row in targets.values()) ==

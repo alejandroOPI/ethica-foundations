@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "Please cite this Lean edition and specify this version for computational results. GPT-6.3 Astra, Gemini 4 Neon and Claude Fable 5.2 are AI systems."
-title: "What fixes a judgment? Parallelism, identity and the limits of observation in Spinoza’s Ethics I–II"
+title: "What Does It Take to Believe in Spinoza’s God? Formalizing the Ethics and reconstructing its hidden assumptions"
 authors:
   - given-names: "Alejandro"
     family-names: "Maza"
   - name: "GPT-6.3 Astra"
   - name: "Claude Fable 5.2"
   - name: "Neon"
-version: "1.3"
+version: "1.4"
 date-released: 2026-12-14
 repository-code: "https://github.com/alejandroOPI/ethica-foundations"
-url: "https://github.com/alejandroOPI/ethica-foundations/releases/tag/foundations-v1.3"
+url: "https://github.com/alejandroOPI/ethica-foundations/releases/tag/foundations-v1.4"
