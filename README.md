@@ -16,6 +16,27 @@ Can a complete record of bodily acts and judgments establish that the mind and t
 
 The [joint example](writing/joint-model.md), [assumption guide](writing/assumptions.md) and [proposition ledger](PROOFS.md) distinguish the claims about Spinoza’s Latin from the formal results. Download [Ethica.html](https://github.com/alejandroOPI/ethica-foundations/releases/download/foundations-v1.1/Ethica.html) and open the saved file in a browser to explore the text, dependencies and choices of premises offline.
 
+## Build on the Lean library
+
+You can import the proofs into another Lean project. Use [this toolchain](lean-toolchain) and add the following dependency to your `lakefile.toml`.
+
+```toml
+[[require]]
+name = "ethica"
+git = "https://github.com/alejandroOPI/ethica-foundations.git"
+rev = "foundations-v1.1"
+```
+
+Save [Extension.lean](examples/Extension.lean) in your project root and run
+
+```sh
+lake update
+lake build Ethica
+lake env lean -DwarningAsError=true Extension.lean
+```
+
+The example imports `Ethica` and applies `groundCost` to find a substance present in every state. It explicitly assumes `Ground`, which already entails the reconstruction of I.14. To contribute an alternative proof or counterexample, see [Contributing](CONTRIBUTING.md).
+
 ## Reproduce the results
 
 Use Python 3.9 or later and [Elan](https://github.com/leanprover/elan) with the pinned Lean 4.36.0 toolchain. The verification runs locally with no external Lean packages.
@@ -45,3 +66,12 @@ Alejandro Maza, GPT-6.3 Astra, Claude Fable 5.2 and Neon. 2026. *What fixes a ju
 Alejandro Maza directed the project. GPT-6.3 Astra and Claude Fable 5.2 are AI systems. Astra produced the reconstruction, the proofs and the manuscript. Fable carried out an independent check of the 85 primary Lean targets against the Latin. Version 1.1 corrects the author credit of version 1.0 and changes nothing else. This edition has not undergone journal peer review.
 
 The Latin and R. H. M. Elwes’s public-domain English translation come from [Yuki Nakamura’s text collection](https://github.com/Nakammura/spinoza-ethica-lean/tree/6d4c0461265e50a3bbedb640fe60d9ad292b50a7/texts). The [importer](tools/sources.py) pins the revision. The included [Part I definitions](Ethica/PartI/Nakamura/Definitions.lean) retain their [original MIT license](Ethica/PartI/Nakamura/LICENSE).
+
+## Reuse and attribution
+
+These terms cover this repository and the same project materials distributed in the [v1.0](https://github.com/alejandroOPI/ethica-foundations/releases/tag/foundations-v1.0) and [v1.1](https://github.com/alejandroOPI/ethica-foundations/releases/tag/foundations-v1.1) releases, including their source archives.
+
+- **Code and proofs** are under the [MIT License](LICENSE). This includes Lean sources, code examples, scripts, build configuration, templates, JavaScript and CSS. You can copy, change and redistribute the software, including commercially. Keep the applicable copyright and permission notices with copies or substantial portions.
+- **The paper, original documentation and editorial content** are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([full terms](LICENSE-DOCS)). This includes the manuscript, PDF, explanatory prose, original annotations and curated data. Credit Alejandro Maza, GPT-6.3 Astra, Claude Fable 5.2 and Neon, link to the source and license, retain applicable notices and indicate changes. For example, “Adapted from [What fixes a judgment?](https://github.com/alejandroOPI/ethica-foundations) by Alejandro Maza, GPT-6.3 Astra, Claude Fable 5.2 and Neon, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Examples shortened.”
+- **Mixed files** such as `Ethica.html` and the statement index retain the terms for each component. The code and Lean statements use MIT, and original editorial prose uses CC BY 4.0.
+- **Third-party materials** retain their own terms. Preserve [Yuki Nakamura’s MIT notice](Ethica/PartI/Nakamura/LICENSE) with the included definitions. The public-domain Latin and Elwes translation remain public domain. The project licenses do not cover third-party quotations or embedded fonts.

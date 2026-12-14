@@ -1,5 +1,6 @@
 """Reproduce the staged edition from just the files in the Git index."""
 
+import argparse
 import os
 from pathlib import Path
 import re
@@ -27,6 +28,8 @@ def check_edition(root):
     artifacts = {name: (root / name).read_bytes() for name in generated}
     subprocess.run([sys.executable, "tools/build.py"], cwd=root, check=True)
     subprocess.run([sys.executable, "tools/replicate.py"], cwd=root, check=True)
+    subprocess.run(["lake", "env", "lean", "-DwarningAsError=true", "examples/Extension.lean"],
+                   cwd=root, check=True)
     for name, staged in artifacts.items():
         if (root / name).read_bytes() != staged:
             raise ValueError(f"{name} differs from the clean build. Check the staged inputs and output.")
@@ -38,6 +41,10 @@ def check_edition(root):
 
 
 if __name__ == "__main__":
+    # Existing CI and older contributor commands pass this flag.
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--skip-paper", action="store_true", help=argparse.SUPPRESS)
+    parser.parse_args()
     with TemporaryDirectory(prefix="ethica-audit-") as directory:
         subprocess.run(["git", "checkout-index", "--all", "--prefix=" + directory + os.sep],
                        cwd=ROOT, check=True)
