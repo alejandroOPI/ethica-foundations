@@ -32,8 +32,9 @@ def verify():
             match = re.fullmatch(r"depends on axioms: \[(.*)\]", report)
             require(match and set(match[1].split(", ")) <= {"propext", "Classical.choice", "Quot.sound"}, name)
     # Check the statement inventory against both the edition and Lean.
-    subprocess.run(["lake", "env", "lean", "-DwarningAsError=true", "examples/TwoOfThree.lean"],
-                   cwd=ROOT, check=True)
+    for example in ("TwoOfThree", "LatinExamples"):
+        subprocess.run(["lake", "env", "lean", "-DwarningAsError=true", f"examples/{example}.lean"],
+                       cwd=ROOT, check=True)
     index = read("writing/Foundations.lean")
     labels = re.findall(r"^-- §(\d+) \|", index, re.M)
     require(labels == [str(i) for i in range(1, 17)], "Index sections")

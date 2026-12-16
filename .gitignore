@@ -3,3 +3,5 @@
 __pycache__/
 /node_modules/
 /writing/*.pdf
+/writing/foundations.md
+/writing/paper.md

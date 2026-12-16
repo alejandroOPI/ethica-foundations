@@ -10,7 +10,15 @@ Can you believe that two substances identical in every respect are one and still
 
 We came to this question after giving [all 259 numbered propositions](https://github.com/alejandroOPI/ethica-five-parts) a formal reading in Lean. We went back through the 85 propositions of Parts I–II and asked what we had contributed to the argument. For each disputed step we tried to build a world in which the other assumptions hold and the conclusion fails.
 
-## Keep two of the three
+## I.5 · Keep two of the three
+
+[![Propositio V and its demonstration, page 4 of Spinoza’s Ethics, 1677](edition/facsimiles/ethica-i-5.svg)](https://diglib.hab.de/drucke/ac-343/00052.jpg)
+
+> *In rerum naturâ non possunt dari duæ, aut plures substantiæ ejusdem naturæ, sive attributi.*
+>
+> There cannot exist in the universe two or more substances having the same nature or attribute.
+
+**Try it with numbers.** Suppose each substance has every attribute except the one bearing its own number. Substances 0 and 1 both have attribute 2. Only the second has attribute 0. The [Lean example](examples/LatinExamples.lean) checks those four facts and uses the shared 2 to refute the rule in this model.
 
 Spinoza’s I.5 rules out distinct substances sharing even one attribute. Assume every substance has an attribute. [We proved](Ethica/Proofs/Principles.lean) that I.5 is equivalent in this setting to three commitments together. Each pair leaves a different possibility open.
 
@@ -26,9 +34,23 @@ Spinoza’s I.5 rules out distinct substances sharing even one attribute. Assume
 lake env lean -DwarningAsError=true examples/TwoOfThree.lean
 ```
 
-## What would I have to rule out?
+## I.14 · What would I have to rule out?
 
-Even if I accept all three, every attribute could have its own separate bearer. No two would share an attribute. Why should they all belong to one substance? And why must that substance exist?
+[![Propositio XIV and its demonstration, page 12 of Spinoza’s Ethics, 1677](edition/facsimiles/ethica-i-14.svg)](https://diglib.hab.de/drucke/ac-343/00060.jpg)
+
+> *Præter Deum nulla dari, neque concipi potest substantia.*
+>
+> Besides God no substance can be granted or conceived.
+
+**Reverse the rule.** Give each substance only the attribute with its own number. Every attribute now has a bearer. No two substances share an attribute, so I.5 holds. Yet no substance has both 0 and 1. How could any one substance have them all?
+
+Look for *per Prop. 5.* in the demonstration. Spinoza uses I.5 to exclude a second substance once he has invoked God’s existence by I.11. The [second example](examples/LatinExamples.lean) shows why I.5 alone leaves the question open.
+
+```sh
+lake env lean -DwarningAsError=true examples/LatinExamples.lean
+```
+
+*Scans from Spinoza’s [Opera posthuma](https://diglib.hab.de/drucke/ac-343/start.htm) (1677), Herzog August Bibliothek, Wolfenbüttel, Ac. 343, pp. 4 and 12. Select either image for the full page. The transcriptions of the propositions use s for long ſ and join words across lines. English translation by R. H. M. Elwes (1883).*
 
 The [eight countermodels for I.14](writing/assumptions.md#eight-independent-premises-of-i14) separate those questions. One has a unique candidate for divine substance, with every attribute, absent in every state. Another has a bearer present in just one of two states. In each example seven commitments survive. The eighth tells me exactly where I need an argument.
 
